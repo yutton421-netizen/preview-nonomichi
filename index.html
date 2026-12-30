@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>農家民宿野の道｜阿波の畑の宿</title>
+<meta name="description" content="徳島県阿波市阿波町北西谷の農家民宿野の道。有機大豆の豆腐作りと、有機野菜の収穫を体験できる畑の宿です。脇町ICから車で約10分。営業時間は9:00〜19:00。ご予約や料金のお問い合わせは、お電話で宿へ直接どうぞ。">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#22301F">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="農家民宿野の道">
+<meta property="og:title" content="農家民宿野の道｜阿波の畑の宿">
+<meta property="og:description" content="阿波の畑に泊まり、豆から豆腐をつくる。有機大豆の豆腐作りと有機野菜の収穫ができる、徳島県阿波市の農家民宿です。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1562702076-c719c8796b8d?q=80&amp;w=1200&amp;h=630&amp;auto=format&amp;fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2322301F'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23F2F4EA' font-family='serif'%3E%E9%87%8E%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@500;700&amp;family=Noto+Sans+JP:wght@400;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "農家民宿野の道",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "徳島県",
+    "addressLocality": "阿波市",
+    "streetAddress": "阿波町北西谷49"
+  },
+  "telephone": "090-5377-9938"
+}
+</script>
+<style>
+/* ---------- 設計値 ---------- */
+:root {
+  /* 色: 畑の深緑・豆乳の白・大豆の黄金（黄金は電話ボタンだけに使う） */
+  --field: #22301F;
+  --field-soft: #4C5A46;
+  --field-line: rgba(34, 48, 31, .28);
+  --soy: #F2F4EA;
+  --soy-soft: #C9D0BD;
+  --soy-line: rgba(242, 244, 234, .28);
+  --bean: #DDB45C;
+
+  --font-head: "Kaisei Decol", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-body: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+
+  /* 文字（スマホ値。768px以上で原寸） */
+  --fs-xl: 45px;
+  --fs-l: min(32px, 8.4vw);
+  --fs-m: 26px;
+  --fs-s: 20px;
+  --fs-body: 16px;
+  --fs-note: 12px;
+
+  /* 余白（8の倍数） */
+  --sp-1: 8px;
+  --sp-2: 16px;
+  --sp-3: 24px;
+  --sp-4: 40px;
+  --sp-5: 64px;
+  --sp-6: 96px;
+  --section: 96px;
+  --gutter: 20px;
+
+  --container: 1100px;
+  --radius: 2px;
+  --bar: 56px;
+  --photo-tone: saturate(.82) contrast(1.05) sepia(.06);
+}
+@media (min-width: 768px) {
+  :root {
+    --fs-xl: 56px; --fs-l: 40px; --fs-m: 32px; --fs-s: 24px;
+    --section: 120px; --gutter: 40px;
+  }
+}
+
+/* ---------- 基本 ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom));
+  background: var(--field);
+  color: var(--field);
+  font: 400 var(--fs-body)/1.8 var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p, dl, dd, ul, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; filter: var(--photo-tone); }
+a { color: inherit; }
+h2, h3 { font-family: var(--font-head); line-height: 1.4; letter-spacing: .08em; }
+h2 { font-size: var(--fs-l); font-weight: 700; letter-spacing: .04em; }
+h3 { font-size: var(--fs-s); font-weight: 700; }
+.phrase { display: inline-block; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+.container {
+  width: 100%;
+  max-width: calc(var(--container) + var(--gutter) * 2);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+.section { padding-block: var(--section); }
+.is-light { background: var(--soy); color: var(--field); }
+.is-dark { background: var(--field); color: var(--soy); }
+.sublabel {
+  display: block;
+  margin-bottom: var(--sp-2);
+  font: 400 var(--fs-note)/1.4 var(--font-body);
+  letter-spacing: .16em;
+}
+.photo { overflow: hidden; background: var(--field-soft); border-radius: var(--radius); }
+.note { font-size: var(--fs-note); line-height: 1.8; }
+
+/* 電話ボタン */
+.call-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 64px;
+  padding: var(--sp-2);
+  background: var(--bean);
+  color: var(--field);
+  border-radius: var(--radius);
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: .04em;
+  text-decoration: none;
+  transition: background-color .2s;
+}
+.call-button:hover { background: #E8C678; }
+.is-light .call-button:focus-visible { outline-color: var(--field); }
+.is-dark .call-button:focus-visible, .hero .call-button:focus-visible, .closing .call-button:focus-visible { outline-color: var(--soy); }
+.icon-phone { flex: none; width: 20px; height: 20px; fill: currentColor; }
+
+/* 電話番号の大きな表示 */
+.phone-number {
+  display: inline-block;
+  padding-block: var(--sp-1);
+  font-family: var(--font-head);
+  font-weight: 500;
+  font-size: var(--fs-l);
+  line-height: 1.4;
+  letter-spacing: .04em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.phone-number:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 8px; }
+
+/* ---------- ヘッダー ---------- */
+.site-header { position: absolute; inset: 0 0 auto; z-index: 2; color: var(--soy); }
+.site-header .container { display: flex; align-items: center; justify-content: space-between; min-height: 64px; max-width: none; }
+.site-name { font-family: var(--font-head); font-weight: 500; letter-spacing: .12em; }
+.header-call { display: none; }
+
+/* ---------- ファーストビュー ---------- */
+.hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 600px;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  background: var(--field);
+  color: var(--soy);
+}
+.hero-photo { position: absolute; inset: 0; }
+.hero-photo img { object-position: 46% 50%; transform-origin: 50% 20%; animation: slow-zoom 20s ease-out both; }
+.hero-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to left, rgba(24, 34, 21, .62), rgba(24, 34, 21, 0) 62%),
+    linear-gradient(to top, rgba(24, 34, 21, .94) 4%, rgba(24, 34, 21, .66) 38%, rgba(24, 34, 21, .22) 66%, rgba(24, 34, 21, .5));
+}
+@keyframes slow-zoom { from { transform: scale(1); } to { transform: scale(1.08); } }
+.hero-title {
+  --size: min(27vw, 14.5svh);
+  position: absolute;
+  top: 72px;
+  right: calc(var(--gutter) - 4px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  writing-mode: vertical-rl;
+  font-family: var(--font-head);
+  line-height: 1;
+}
+.hero-title .name { font-size: 80px; font-size: var(--size); font-weight: 700; letter-spacing: .02em; }
+.hero-title .kind { padding-top: var(--sp-1); font-size: var(--fs-s); font-weight: 500; letter-spacing: .32em; }
+.hero-copy { position: relative; padding-bottom: calc(var(--sp-3) + env(safe-area-inset-bottom)); }
+.catch { font-family: var(--font-head); font-weight: 700; font-size: var(--fs-m); line-height: 1.4; letter-spacing: .08em; }
+.hero-lead { margin-top: var(--sp-2); }
+.hero .call-button { width: 100%; margin-top: var(--sp-3); }
+
+/* ---------- 選ばれる理由 ---------- */
+.reasons { overflow: hidden; }
+.reason-list { position: relative; margin-top: var(--sp-5); }
+/* 轍: 畑の道に残る2本のわだちが、3つの理由をつなぐ */
+.track { position: absolute; inset: 0 auto 0 0; width: 28px; pointer-events: none; }
+.track svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.track path { fill: none; stroke: var(--field-soft); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.track .track-wide { display: none; }
+.track::before, .track::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  width: 14px;
+  height: 480px;
+  border: solid var(--field-soft);
+  border-width: 0 1.5px;
+}
+.track::before { display: none; }
+.track::after { top: 100%; }
+.reason { position: relative; padding-left: 48px; }
+.reason + .reason { margin-top: var(--sp-5); }
+.reason .photo { aspect-ratio: 3 / 2; margin-right: calc(var(--gutter) * -1); border-radius: var(--radius) 0 0 var(--radius); }
+.reason-body { padding-top: var(--sp-3); }
+.reason-number { display: block; margin-bottom: var(--sp-1); font: 500 var(--fs-s)/1.4 var(--font-head); letter-spacing: .08em; }
+.reason h3 { padding-bottom: var(--sp-2); margin-bottom: var(--sp-2); border-bottom: 1px solid var(--field-line); }
+
+/* ---------- 宿の紹介 ---------- */
+.stay-wide { position: relative; height: 68vh; height: 68svh; min-height: 400px; max-height: 760px; border-radius: 0; }
+.stay-wide img { object-position: 62% 70%; }
+.stay-grid { position: relative; display: flow-root; padding-bottom: var(--section); }
+.stay-road { width: 78%; margin: -96px 0 0 auto; aspect-ratio: 3 / 4; }
+.stay-road img { object-position: 50% 78%; }
+.stay-text { padding-top: var(--sp-5); }
+.stay-text p { margin-top: var(--sp-3); }
+.stay-vertical {
+  position: absolute;
+  top: var(--sp-4);
+  left: var(--gutter);
+  writing-mode: vertical-rl;
+  font: 500 var(--fs-s)/1 var(--font-head);
+  letter-spacing: .4em;
+}
+.stay .note { margin-top: var(--sp-4); color: var(--soy-soft); }
+
+/* ---------- 宿泊案内 ---------- */
+.guide-lead { margin-top: var(--sp-3); }
+.guide-table { margin-top: var(--sp-4); border-top: 1px solid var(--field-line); }
+.guide-table > div { display: grid; grid-template-columns: 88px 1fr; gap: var(--sp-2); padding-block: var(--sp-3); border-bottom: 1px solid var(--field-line); }
+.guide-table dt { font-weight: 700; }
+.guide-hours { font: 500 var(--fs-m)/1.2 var(--font-head); letter-spacing: .04em; }
+.guide-call { margin-top: var(--sp-5); }
+.guide-call h3 { margin-bottom: var(--sp-2); }
+.guide-call .phone-number { margin-top: var(--sp-3); }
+.guide-call .call-button { width: 100%; margin-top: var(--sp-2); }
+
+/* ---------- アクセス ---------- */
+.access-info { margin-top: var(--sp-4); }
+.access-info div { padding-block: var(--sp-2); border-top: 1px solid var(--soy-line); }
+.access-info div:last-child { border-bottom: 1px solid var(--soy-line); }
+.access-info dt { font-size: var(--fs-note); letter-spacing: .08em; color: var(--soy-soft); }
+.access-info a { display: inline-block; min-height: 44px; line-height: 44px; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+.map { margin-top: var(--sp-4); aspect-ratio: 4 / 5; }
+.map iframe { display: block; width: 100%; height: 100%; border: 0; filter: saturate(.7); }
+
+/* ---------- よくある質問 ---------- */
+.faq-list { margin-top: var(--sp-4); border-top: 1px solid var(--field-line); }
+.faq-item { border-bottom: 1px solid var(--field-line); }
+.faq-item h3 { font-size: inherit; letter-spacing: .04em; }
+.faq-item button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  width: 100%;
+  min-height: 72px;
+  padding: var(--sp-2) 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: 700 18px/1.6 var(--font-head);
+  letter-spacing: .06em;
+  text-align: left;
+  cursor: pointer;
+}
+.faq-mark { position: relative; flex: none; width: 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; top: 7px; left: 0; width: 16px; height: 1.5px; background: currentColor; transition: transform .3s; }
+.faq-mark::after { transform: rotate(90deg); }
+[aria-expanded="true"] .faq-mark::after { transform: rotate(0); }
+.faq-answer { padding: 0 var(--sp-4) var(--sp-3) 0; }
+
+/* ---------- 最終CTA ---------- */
+.closing { position: relative; display: grid; align-items: end; min-height: 640px; padding-block: var(--section) var(--sp-5); background: #3A3020; color: var(--soy); overflow: hidden; }
+.closing-photo { position: absolute; inset: 0; }
+.closing-photo img { object-position: 42% 50%; }
+.closing-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(24, 34, 21, .94) 10%, rgba(24, 34, 21, .76) 60%, rgba(24, 34, 21, .3)); }
+.closing-body { position: relative; }
+.closing p { margin-top: var(--sp-3); }
+.closing .call-button { width: 100%; min-height: 80px; margin-top: var(--sp-4); font-size: 18px; }
+
+/* ---------- フッター ---------- */
+.site-footer { padding-block: var(--sp-5) var(--sp-4); }
+.footer-name { font: 700 var(--fs-s)/1.4 var(--font-head); letter-spacing: .12em; }
+.footer-info { margin-top: var(--sp-2); }
+.footer-info a { display: inline-block; min-height: 44px; line-height: 44px; }
+.site-footer .note { margin-top: var(--sp-3); padding-top: var(--sp-3); border-top: 1px solid var(--soy-line); color: var(--soy-soft); }
+.site-footer .note span { display: block; }
+
+/* ---------- スマホの固定バー ---------- */
+.call-bar {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 10;
+  padding-bottom: env(safe-area-inset-bottom);
+  background: var(--bean);
+  color: var(--field);
+  visibility: hidden;
+  transform: translateY(100%);
+  transition: transform .3s ease, visibility 0s .3s;
+}
+.call-bar.is-visible { visibility: visible; transform: none; transition: transform .3s ease; }
+.call-bar a { display: flex; align-items: center; justify-content: center; gap: 12px; height: var(--bar); font-weight: 700; letter-spacing: .08em; text-decoration: none; }
+.call-bar a:focus-visible { outline-offset: -6px; }
+
+/* ---------- 768px以上 ---------- */
+@media (min-width: 768px) {
+  body { padding-bottom: 0; }
+  .call-bar { display: none; }
+  .header-call { display: inline-flex; align-items: center; min-height: 44px; padding-inline: var(--sp-1); text-underline-offset: 8px; text-decoration-thickness: 1px; }
+  .site-header .container { min-height: 88px; }
+  .hero-title { --size: min(18vw, 21svh); top: 104px; right: clamp(40px, 7vw, 120px); gap: var(--sp-3); }
+  .hero-copy { max-width: none; padding-bottom: var(--sp-5); }
+  h2 { letter-spacing: .08em; }
+  .catch { font-size: var(--fs-l); }
+  .hero .call-button, .closing .call-button, .guide-call .call-button { width: auto; padding-inline: var(--sp-4); }
+  .hero .call-button { margin-top: var(--sp-4); }
+  .reason .photo { margin-right: 0; border-radius: var(--radius); }
+  .reason + .reason { margin-top: var(--sp-6); }
+  .stay-grid { display: grid; grid-template-columns: 1fr 42%; gap: var(--sp-4); }
+  .stay-text h2 { font-size: var(--fs-m); }
+  .stay-road { grid-area: 1 / 2; width: 100%; margin-top: -120px; }
+  .stay-text { grid-area: 1 / 1; padding-top: var(--sp-6); }
+  .stay-vertical { display: none; }
+  .guide-table > div { grid-template-columns: 160px 1fr; }
+  .map { aspect-ratio: 16 / 9; }
+  .faq-item button { min-height: 88px; font-size: 20px; }
+  .closing { min-height: 720px; padding-bottom: var(--sp-6); }
+  .closing h2 { font-size: var(--fs-xl); }
+  .closing .call-button { padding-inline: var(--sp-5); }
+}
+
+/* ---------- 1024px以上 ---------- */
+@media (min-width: 1024px) {
+  .reason-list { --gap: 160px; margin-top: var(--sp-6); }
+  .reason { display: grid; grid-template-columns: 56% 8% 36%; align-items: center; padding-left: 0; }
+  .reason + .reason { margin-top: var(--gap); }
+  .reason .photo { grid-area: 1 / 1; }
+  .reason-body { grid-area: 1 / 3; padding-top: 0; }
+  .reason:nth-of-type(even) { grid-template-columns: 36% 8% 56%; }
+  .reason:nth-of-type(even) .photo { grid-area: 1 / 3; }
+  .reason:nth-of-type(even) .reason-body { grid-area: 1 / 1; }
+  .track { width: 100%; }
+  .track .track-narrow { display: none; }
+  .track .track-wide { display: block; position: absolute; inset: 0; }
+  .track-wide.left { transform: translateX(-7px); }
+  .track-wide.right { transform: translateX(7px); }
+  .track::before { display: block; bottom: 100%; }
+  .track::before, .track::after { left: calc(60% - 7.75px); width: 15.5px; }
+  .stay-vertical { display: block; top: auto; bottom: var(--section); left: calc(58% - 88px); }
+  .stay-grid { gap: var(--sp-5); }
+  .stay-text { padding-right: var(--sp-4); }
+  .stay-text h2 { font-size: var(--fs-l); }
+  .guide-layout { display: grid; grid-template-columns: 1fr 384px; column-gap: var(--sp-6); align-items: start; }
+  .guide-layout .guide-table, .guide-layout .guide-call { margin-top: var(--sp-5); }
+  .access-layout { display: grid; grid-template-columns: 360px 1fr; gap: var(--sp-5); align-items: stretch; }
+  .map { margin-top: 0; aspect-ratio: auto; min-height: 520px; margin-right: calc((min(100vw, 1180px) - 100vw) / 2 - 40px); border-radius: var(--radius) 0 0 var(--radius); }
+  .faq-layout { display: grid; grid-template-columns: 360px 1fr; gap: var(--sp-5); align-items: start; }
+  .faq-list { margin-top: 0; }
+}
+
+/* ---------- 動き ---------- */
+.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; transition-delay: calc(var(--order, 0) * .1s); }
+.js .reveal.is-shown { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; transform: none; }
+}
+</style>
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></symbol>
+</svg>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <div class="container">
+    <p class="site-name">農家民宿野の道</p>
+    <a class="header-call" href="tel:09053779938">電話する</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ファーストビュー -->
+  <section class="hero" id="hero">
+    <div class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1562702076-c719c8796b8d?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+           srcset="https://images.unsplash.com/photo-1562702076-c719c8796b8d?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1562702076-c719c8796b8d?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+           sizes="100vw" width="1600" height="1065" loading="eager" fetchpriority="high"
+           alt="朝日が差し込む、葉の茂った大豆畑"
+           onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1719846923269-6fdf75444cb8?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </div>
+    <h1 class="hero-title"><span class="kind">農家民宿</span><span class="name">野の道</span></h1>
+    <div class="container hero-copy">
+      <p class="catch"><span class="phrase">阿波の畑に泊まり、</span><br><span class="phrase">豆から豆腐をつくる。</span></p>
+      <p class="hero-lead">有機大豆の豆腐作りと、有機野菜の収穫。<br>徳島県阿波市阿波町北西谷の農家民宿です。</p>
+      <a class="call-button" href="tel:09053779938"><svg class="icon-phone" aria-hidden="true"><use href="#phone"/></svg>電話で予約・問い合わせる</a>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section is-light reasons" aria-labelledby="reasons-title">
+    <div class="container">
+      <h2 id="reasons-title" class="reveal"><span class="sublabel">REASON</span><span class="phrase">食べるものを、</span><br><span class="phrase">自分の手でつくる旅。</span></h2>
+      <div class="reason-list">
+        <div class="track" id="track" aria-hidden="true">
+          <svg class="track-narrow" viewBox="0 0 28 100" preserveAspectRatio="none">
+            <path d="M7.75 0C7.75 6 1 9 1 16S13 27 13 34 1 45 1 52 13 63 13 70 1 81 1 88 7.75 95 7.75 100"/>
+            <path d="M20.25 0C20.25 6 14 9 14 16S26 27 26 34 14 45 14 52 26 63 26 70 14 81 14 88 20.25 95 20.25 100"/>
+          </svg>
+          <svg class="track-wide left" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M60 0V25C60 34 40 29 40 38V62C40 71 60 66 60 75V100"/></svg>
+          <svg class="track-wide right" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M60 0V25C60 34 40 29 40 38V62C40 71 60 66 60 75V100"/></svg>
+        </div>
+
+        <article class="reason">
+          <div class="photo reveal">
+            <img src="https://images.unsplash.com/photo-1722635940350-d1b2e5129379?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop"
+                 srcset="https://images.unsplash.com/photo-1722635940350-d1b2e5129379?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1722635940350-d1b2e5129379?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w"
+                 sizes="(min-width:1024px) 616px, 90vw" width="1200" height="800" loading="lazy"
+                 alt="切り分けて重ねた、白い木綿豆腐"
+                 onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1639843606783-b2f9c50a7468?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop'">
+          </div>
+          <div class="reason-body reveal" style="--order:1">
+            <span class="reason-number">01</span>
+            <h3><span class="phrase">有機大豆が、</span><span class="phrase">豆腐になる。</span></h3>
+            <p>有機大豆を使った、豆腐作りの体験ができます。いつもは買ってくる白い一丁を、自分の手で。</p>
+          </div>
+        </article>
+
+        <article class="reason">
+          <div class="photo reveal">
+            <img src="https://images.unsplash.com/photo-1627989147125-a004d05946d3?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop"
+                 srcset="https://images.unsplash.com/photo-1627989147125-a004d05946d3?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1627989147125-a004d05946d3?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w"
+                 sizes="(min-width:1024px) 616px, 90vw" width="1200" height="800" loading="lazy"
+                 alt="採れたてのトマトや豆、葉物野菜を盛ったかご"
+                 onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1624668430039-0175a0fbf006?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop'">
+          </div>
+          <div class="reason-body reveal" style="--order:1">
+            <span class="reason-number">02</span>
+            <h3><span class="phrase">野菜の重さは、</span><span class="phrase">採ると分かる。</span></h3>
+            <p>有機野菜の収穫体験ができます。土の上に立ち、自分で採る。いま何が採れるかは、お電話でどうぞ。</p>
+          </div>
+        </article>
+
+        <article class="reason">
+          <div class="photo reveal">
+            <img src="https://images.unsplash.com/photo-1762178906309-d6bd220b21f7?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop"
+                 srcset="https://images.unsplash.com/photo-1762178906309-d6bd220b21f7?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1762178906309-d6bd220b21f7?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w"
+                 sizes="(min-width:1024px) 616px, 90vw" width="1200" height="800" loading="lazy"
+                 alt="雲のかかる山並みへまっすぐ延びる、田畑のあいだの道"
+                 onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1762178906098-5e393e50ce65?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop'">
+          </div>
+          <div class="reason-body reveal" style="--order:1">
+            <span class="reason-number">03</span>
+            <h3><span class="phrase">脇町ICから、</span><span class="phrase">車で約10分。</span></h3>
+            <p>高速道路を降りたら、宿まではもうひと息。着いたその日から、畑のそばで過ごせます。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿の紹介 -->
+  <section class="is-dark stay" aria-labelledby="stay-title">
+    <div class="photo stay-wide">
+      <img src="https://images.unsplash.com/photo-1698877716509-408261f38661?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+           srcset="https://images.unsplash.com/photo-1698877716509-408261f38661?q=80&amp;w=800&amp;h=900&amp;crop=right&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1698877716509-408261f38661?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+           sizes="100vw" width="1600" height="900" loading="lazy"
+           alt="山すそに瓦屋根の家と田畑が広がる里山"
+           onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1774304233896-62d078d03673?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </div>
+    <div class="container stay-grid">
+      <div class="photo stay-road">
+        <img src="https://images.unsplash.com/photo-1727359224881-78609cc43eb2?q=80&amp;w=1000&amp;auto=format&amp;fit=crop"
+             srcset="https://images.unsplash.com/photo-1727359224881-78609cc43eb2?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1727359224881-78609cc43eb2?q=80&amp;w=1000&amp;auto=format&amp;fit=crop 1000w"
+             sizes="(min-width:1180px) 462px, (min-width:768px) 42vw, 78vw" width="1000" height="1500" loading="lazy"
+             alt="2本のわだちが残る、田んぼのなかの砂利道"
+             onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1762178906098-5e393e50ce65?q=80&amp;w=1000&amp;auto=format&amp;fit=crop'">
+      </div>
+      <span class="stay-vertical" aria-hidden="true">阿波町北西谷</span>
+      <div class="stay-text reveal">
+        <h2 id="stay-title"><span class="sublabel">STAY</span><span class="phrase">北西谷の畑のなか。</span><br><span class="phrase">農家に帰る夜がある。</span></h2>
+        <p>野の道は、阿波町北西谷の農家民宿。<br>有機大豆と有機野菜の畑が、ここの日常です。</p>
+        <p>採る、つくる、その土地で眠る。<br>農家の1日に、そっと混ざりに来てください。</p>
+        <p class="note">掲載写真は、里山や体験のイメージです。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿泊案内 -->
+  <section class="section is-light" aria-labelledby="guide-title">
+    <div class="container">
+      <h2 id="guide-title" class="reveal"><span class="sublabel">GUIDE</span><span class="phrase">泊まりたくなったら、</span><br><span class="phrase">電話を1本ください。</span></h2>
+      <div class="guide-layout">
+        <dl class="guide-table reveal">
+          <div><dt>営業時間</dt><dd class="guide-hours">9:00〜19:00</dd></div>
+          <div><dt>体験</dt><dd>有機大豆の豆腐作り<br>有機野菜の収穫</dd></div>
+          <div><dt>料金</dt><dd>お問い合わせください</dd></div>
+          <div><dt>ご予約</dt><dd>お電話で直接うけたまわります</dd></div>
+        </dl>
+        <div class="guide-call reveal" style="--order:1">
+          <h3>お電話で伝えること</h3>
+          <p>泊まりたい日、人数、やってみたい体験。この3つが決まっていれば、話が早く進みます。</p>
+          <a class="phone-number" href="tel:09053779938">090-5377-9938</a><br>
+          <a class="call-button" href="tel:09053779938"><svg class="icon-phone" aria-hidden="true"><use href="#phone"/></svg>電話で予約・問い合わせる</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section is-dark" aria-labelledby="access-title">
+    <div class="container access-layout">
+      <div class="reveal">
+        <h2 id="access-title"><span class="sublabel">ACCESS</span><span class="phrase">高速を降りて、</span><br><span class="phrase">あと少しで畑。</span></h2>
+        <dl class="access-info">
+          <div><dt>所在地</dt><dd>徳島県阿波市阿波町北西谷49</dd></div>
+          <div><dt>お車で</dt><dd>脇町ICから約10分</dd></div>
+          <div><dt>電話</dt><dd><a href="tel:09053779938">090-5377-9938</a></dd></div>
+          <div><dt>地図</dt><dd><a href="https://maps.google.com/maps?q=徳島県阿波市阿波町北西谷49" target="_blank" rel="noopener">Googleマップで道順を見る</a></dd></div>
+        </dl>
+      </div>
+      <div class="photo map">
+        <iframe src="https://maps.google.com/maps?q=徳島県阿波市阿波町北西谷49&amp;output=embed" title="農家民宿野の道（徳島県阿波市阿波町北西谷49）の地図" width="600" height="520" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section is-light" aria-labelledby="faq-title">
+    <div class="container faq-layout">
+      <h2 id="faq-title" class="reveal"><span class="sublabel">FAQ</span><span class="phrase">気になることを、</span><br><span class="phrase">先に3つ。</span></h2>
+      <div class="faq-list reveal" style="--order:1">
+        <div class="faq-item">
+          <h3><button type="button" aria-expanded="true" aria-controls="faq-1">予約はどうすればいいですか<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-1"><p>お電話で直接ご予約ください。日にちや体験の希望を、その場で相談できるからです。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button type="button" aria-expanded="true" aria-controls="faq-2">どんな体験ができますか<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-2"><p>豆腐作りと、野菜の収穫ができます。有機大豆と有機野菜を使った体験です。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button type="button" aria-expanded="true" aria-controls="faq-3">料金はいくらですか<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-3"><p>お電話でお問い合わせください。日にち、人数、体験の希望をあわせてお伝えください。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終CTA -->
+  <section class="closing" aria-labelledby="closing-title">
+    <div class="closing-photo">
+      <img src="https://images.unsplash.com/photo-1572457224112-06d191bb6d01?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+           srcset="https://images.unsplash.com/photo-1572457224112-06d191bb6d01?q=80&amp;w=800&amp;h=900&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1572457224112-06d191bb6d01?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+           sizes="100vw" width="1600" height="1138" loading="lazy"
+           alt="さやが茶色く実り、逆光に光る収穫前の大豆"
+           onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1639843606783-b2f9c50a7468?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </div>
+    <div class="container closing-body reveal">
+      <h2 id="closing-title"><span class="phrase">阿波の畑に泊まり、</span><br><span class="phrase">豆から豆腐をつくる。</span></h2>
+      <p>泊まりたい日を、まずお電話で。</p>
+      <a class="call-button" href="tel:09053779938"><svg class="icon-phone" aria-hidden="true"><use href="#phone"/></svg>電話で予約・問い合わせる</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- フッター -->
+<footer class="site-footer is-dark">
+  <div class="container">
+    <p class="footer-name">農家民宿野の道</p>
+    <p class="footer-info">徳島県阿波市阿波町北西谷49<br><a href="tel:09053779938">090-5377-9938</a></p>
+    <p class="note"><span>このサイトは農家民宿野の道の紹介ページです。</span><span>このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</span></p>
+  </div>
+</footer>
+
+<!-- スマホ用の固定バー -->
+<div class="call-bar" id="call-bar">
+  <a href="tel:09053779938"><svg class="icon-phone" aria-hidden="true"><use href="#phone"/></svg>電話する</a>
+</div>
+
+<script>
+(function () {
+  // アコーディオン（JavaScriptが動かない環境では、答えが開いたまま読める）
+  document.querySelectorAll('.faq-item button').forEach(function (button) {
+    var answer = document.getElementById(button.getAttribute('aria-controls'));
+    function set(open) { button.setAttribute('aria-expanded', open); answer.hidden = !open; }
+    set(false);
+    button.addEventListener('click', function () { set(answer.hidden); });
+  });
+
+  var bar = document.getElementById('call-bar');
+  var targets = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    bar.classList.add('is-visible');
+    targets.forEach(function (el) { el.classList.add('is-shown'); });
+    return;
+  }
+
+  // 固定バー: ファーストビューを過ぎてから出す
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-visible', !entries[0].isIntersecting);
+  }).observe(document.getElementById('hero'));
+
+  // スクロールに合わせたフェードイン
+  var reveal = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-shown');
+      reveal.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  targets.forEach(function (el) { reveal.observe(el); });
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
